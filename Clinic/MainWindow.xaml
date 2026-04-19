@@ -1,0 +1,44 @@
+﻿<Window x:Class="PrivateClinic.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Приватна Клініка - Вітаємо" Height="450" Width="800"
+        WindowStartupLocation="CenterScreen" Background="#F0F3F5">
+
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="Private Clinic System" 
+                       FontSize="36" FontWeight="ExtraBold" 
+                       Foreground="#2C3E50" Margin="0,0,0,10"
+                       HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Оберіть режим входу" 
+                       FontSize="18" Foreground="#7F8C8D" 
+                       Margin="0,0,0,40" HorizontalAlignment="Center"/>
+
+            <Button x:Name="BtnPatientLogin" Content="Вхід для пацієнта" 
+                    Width="280" Height="50" Margin="0,10"
+                    FontSize="16" Cursor="Hand"
+                    Background="#3498DB" Foreground="White">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+
+            <Button x:Name="BtnAdminLogin" Content="Панель адміністратора" 
+                    Width="280" Height="50" Margin="0,10"
+                    FontSize="16" Cursor="Hand"
+                    Background="#27AE60" Foreground="White">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+
+            <TextBlock Text="v 1.0.0" Margin="0,30,0,0" 
+                       Foreground="#BDC3C7" HorizontalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Window>
